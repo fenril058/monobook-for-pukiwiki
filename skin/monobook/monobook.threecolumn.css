@@ -1,0 +1,55 @@
+ #main-column {
+/*	margin-right: 150px; */
+	margin-right: 12.2em; /* 12.2emでMenuBarと同じ */
+	_margin-right: 12.2em;
+ }
+
+#content {
+	border-right: 1px solid #aaa;
+}
+
+
+
+#sidebar {
+/*	width: 142px;  11.6emでMenuBarと同じ */
+	width: 11.6em;
+	float: right;
+	margin-top: 2.8em;
+/*	margin-left: -142px;   -11.6emでMenuBarと同じ */
+	margin-left: -11.6em;
+	overflow: hidden;
+	position: relative;
+}
+
+/* IE6 + IE7 */
+* html #sidebar {
+	margin-top: 3.0em;
+}
+
+/* Opera8 */
+*+html > /**/body #sidebar {
+	margin-top: 2.8em;
+}
+
+/* -------------------- sidebar -------------------- */
+
+
+
+#sidebar div.menubox,
+#sidebar div.monobook_recent,
+#sidebar div.toolbox {
+	font-size: 90%;
+	background-color: #000;
+	border: 1px solid #aaa;
+	padding: 0 0 .3em .5em;
+	margin-bottom: .5em;
+}
+
+#sidebar ul {
+	font-size: 100%;
+	line-height: 1.5em;
+}
+
+#sidebar li {
+	margin: 0;
+}

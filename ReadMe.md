@@ -69,7 +69,7 @@ $favicon = '';
 $tabs = array('edit', 'diff', 'backup', 'new', 'list');
 ```
 
-###外部リンクの画像アイコン
+### 外部リンクの画像アイコン
 ```php
 // Add an external class to external links
 $enable_relink = FALSE;
